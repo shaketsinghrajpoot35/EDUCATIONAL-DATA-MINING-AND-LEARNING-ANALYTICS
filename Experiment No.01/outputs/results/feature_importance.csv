@@ -1,0 +1,5 @@
+Feature,Random_Forest_Importance,Gradient_Boosting_Importance
+G2,0.8154,0.8308
+absences,0.127,0.1424
+G1,0.0349,0.0198
+studytime,0.0227,0.007

@@ -1,0 +1,16 @@
+Feature,Pearson_r_with_G3
+G2,0.9049
+G1,0.8015
+Medu,0.2171
+Fedu,0.1525
+studytime,0.0978
+famrel,0.0514
+absences,0.0342
+freetime,0.0113
+Walc,-0.0519
+Dalc,-0.0547
+health,-0.0613
+traveltime,-0.1171
+goout,-0.1328
+age,-0.1616
+failures,-0.3604
