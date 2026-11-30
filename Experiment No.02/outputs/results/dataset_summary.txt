@@ -1,0 +1,62 @@
+============================================================
+DATASET INSPECTION SUMMARY
+============================================================
+Dataset Path : D:\Education Data Mining And Analysis\dataset\student-mat.csv
+Shape        : 395 rows x 33 columns
+Duplicates   : 0 duplicate rows
+Total Missing: 0 missing values
+Target Variable: G3 (Final Mathematics Grade, range 0 to 20)
+
+Columns and Data Types:
+  - school       | dtype=str      | missing=0 | unique=2
+  - sex          | dtype=str      | missing=0 | unique=2
+  - age          | dtype=int64    | missing=0 | unique=8
+  - address      | dtype=str      | missing=0 | unique=2
+  - famsize      | dtype=str      | missing=0 | unique=2
+  - Pstatus      | dtype=str      | missing=0 | unique=2
+  - Medu         | dtype=int64    | missing=0 | unique=5
+  - Fedu         | dtype=int64    | missing=0 | unique=5
+  - Mjob         | dtype=str      | missing=0 | unique=5
+  - Fjob         | dtype=str      | missing=0 | unique=5
+  - reason       | dtype=str      | missing=0 | unique=4
+  - guardian     | dtype=str      | missing=0 | unique=3
+  - traveltime   | dtype=int64    | missing=0 | unique=4
+  - studytime    | dtype=int64    | missing=0 | unique=4
+  - failures     | dtype=int64    | missing=0 | unique=4
+  - schoolsup    | dtype=str      | missing=0 | unique=2
+  - famsup       | dtype=str      | missing=0 | unique=2
+  - paid         | dtype=str      | missing=0 | unique=2
+  - activities   | dtype=str      | missing=0 | unique=2
+  - nursery      | dtype=str      | missing=0 | unique=2
+  - higher       | dtype=str      | missing=0 | unique=2
+  - internet     | dtype=str      | missing=0 | unique=2
+  - romantic     | dtype=str      | missing=0 | unique=2
+  - famrel       | dtype=int64    | missing=0 | unique=5
+  - freetime     | dtype=int64    | missing=0 | unique=5
+  - goout        | dtype=int64    | missing=0 | unique=5
+  - Dalc         | dtype=int64    | missing=0 | unique=5
+  - Walc         | dtype=int64    | missing=0 | unique=5
+  - health       | dtype=int64    | missing=0 | unique=5
+  - absences     | dtype=int64    | missing=0 | unique=34
+  - G1           | dtype=int64    | missing=0 | unique=17
+  - G2           | dtype=int64    | missing=0 | unique=17
+  - G3           | dtype=int64    | missing=0 | unique=18
+
+Categorical Columns Unique Values:
+  - school       (2): ['GP', 'MS']
+  - sex          (2): ['F', 'M']
+  - address      (2): ['U', 'R']
+  - famsize      (2): ['GT3', 'LE3']
+  - Pstatus      (2): ['A', 'T']
+  - Mjob         (5): ['at_home', 'health', 'other', 'services', 'teacher']
+  - Fjob         (5): ['teacher', 'other', 'services', 'health', 'at_home']
+  - reason       (4): ['course', 'other', 'home', 'reputation']
+  - guardian     (3): ['mother', 'father', 'other']
+  - schoolsup    (2): ['yes', 'no']
+  - famsup       (2): ['no', 'yes']
+  - paid         (2): ['no', 'yes']
+  - activities   (2): ['no', 'yes']
+  - nursery      (2): ['yes', 'no']
+  - higher       (2): ['yes', 'no']
+  - internet     (2): ['no', 'yes']
+  - romantic     (2): ['no', 'yes']

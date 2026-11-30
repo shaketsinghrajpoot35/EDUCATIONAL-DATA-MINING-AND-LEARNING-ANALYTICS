@@ -1,0 +1,45 @@
+======================================================================
+EXPERIMENT 2: DATA PREPROCESSING FOR MISSING DATA & OUTLIERS
+======================================================================
+Source Dataset (Unchanged) : D:\Education Data Mining And Analysis\Experiment No.01 copy\dataset\student-mat.csv
+Exp 2 Experimental Copy    : D:\Education Data Mining And Analysis\Experiment No.01 copy\dataset\student_performance_exp2.csv (random_state=42)
+Original Missing Values    : 0 (0.00%)
+Exp 2 Controlled Missing   : 160 cells (1.23% overall; 8% in ['G1', 'G2', 'absences', 'studytime', 'age'])
+Pre-Imputation Means       : {'G1': 10.8678, 'G2': 10.8182, 'absences': 5.708, 'studytime': 2.0358, 'age': 16.7328}
+Winsorization Bounds       : absences capped at <= 18.0 (95th pct); G2 floored at >= 5.0 (5th pct)
+
+--- Z-Score Outliers (|Z| > 3) ---
+  Variable    Mean  Std_Dev Threshold  Outlier_Count  Outlier_Percentage
+       age 16.6962   1.2760 |Z| > 3.0              2                0.51
+traveltime  1.4481   0.6975 |Z| > 3.0              8                2.03
+  failures  0.3342   0.7437 |Z| > 3.0             16                4.05
+    famrel  3.9443   0.8967 |Z| > 3.0              8                2.03
+      Dalc  1.4810   0.8907 |Z| > 3.0              9                2.28
+  absences  5.7089   8.0031 |Z| > 3.0              6                1.52
+
+--- Modified Z-Score Outliers (|MZ| > 3.5) ---
+Variable  Median  MAD  MAD_Zero  Threshold  Outlier_Count  Outlier_Percentage
+absences     4.0  4.0     False |MZ| > 3.5              9                2.28
+      G2    11.0  2.0     False |MZ| > 3.5             13                3.29
+
+--- Imputation Comparison (G1, G2, absences) ---
+Variable                                   Stage  Valid_Count  Missing_Count    Mean  Median  Std_Dev  Variance  Min  Max
+      G1                             1. Original          395              0 10.9089 11.0000   3.3192   11.0171  3.0 19.0
+      G1                    2. With Missing (8%)          363             32 10.8678 11.0000   3.2695   10.6896  3.0 19.0
+      G1                         3. Mean Imputed          395              0 10.8678 10.8678   3.1339    9.8215  3.0 19.0
+      G2                             1. Original          395              0 10.7139 11.0000   3.7615   14.1489  0.0 19.0
+      G2                    2. With Missing (8%)          363             32 10.8182 11.0000   3.7157   13.8066  0.0 19.0
+      G2                         3. Mean Imputed          395              0 10.8182 10.8182   3.5616   12.6853  0.0 19.0
+      G2 4. Sequential Interpolated (G1->G2->G3)          390              5 10.7397 11.0000   3.7185   13.8273  0.0 19.0
+absences                             1. Original          395              0  5.7089  4.0000   8.0031   64.0495  0.0 75.0
+absences                    2. With Missing (8%)          363             32  5.7080  4.0000   8.1926   67.1189  0.0 75.0
+absences                         3. Mean Imputed          395              0  5.7080  4.0000   7.8529   61.6676  0.0 75.0
+
+--- Outlier Treatment Comparison (absences, G2) ---
+Variable                               Stage  Valid_Count  Missing_Count    Mean  Median  Std_Dev  Variance  Min  Max
+absences      1. Original (Natural Outliers)          395              0  5.7089  4.0000   8.0031   64.0495  0.0 75.0
+absences 2. Z-Score Outliers Removed (|Z|>3)          389              0  5.0437  4.0000   5.6969   32.4543  0.0 28.0
+absences        3. Winsorized (95th Pct Cap)          395              0  5.0953  4.0000   5.2461   27.5214  0.0 18.0
+      G2      1. Original (Natural Outliers)          395              0 10.7139 11.0000   3.7615   14.1489  0.0 19.0
+      G2       3. Winsorized (5th Pct Floor)          395              0 10.9473 10.8182   3.2443   10.5253  5.0 19.0
+======================================================================

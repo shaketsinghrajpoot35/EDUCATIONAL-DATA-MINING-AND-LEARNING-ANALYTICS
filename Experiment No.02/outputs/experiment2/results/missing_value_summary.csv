@@ -1,0 +1,67 @@
+Dataset,Column,Dtype,Missing_Count,Missing_Percentage
+Original (student-mat.csv),school,str,0,0.0
+Original (student-mat.csv),sex,str,0,0.0
+Original (student-mat.csv),age,int64,0,0.0
+Original (student-mat.csv),address,str,0,0.0
+Original (student-mat.csv),famsize,str,0,0.0
+Original (student-mat.csv),Pstatus,str,0,0.0
+Original (student-mat.csv),Medu,int64,0,0.0
+Original (student-mat.csv),Fedu,int64,0,0.0
+Original (student-mat.csv),Mjob,str,0,0.0
+Original (student-mat.csv),Fjob,str,0,0.0
+Original (student-mat.csv),reason,str,0,0.0
+Original (student-mat.csv),guardian,str,0,0.0
+Original (student-mat.csv),traveltime,int64,0,0.0
+Original (student-mat.csv),studytime,int64,0,0.0
+Original (student-mat.csv),failures,int64,0,0.0
+Original (student-mat.csv),schoolsup,str,0,0.0
+Original (student-mat.csv),famsup,str,0,0.0
+Original (student-mat.csv),paid,str,0,0.0
+Original (student-mat.csv),activities,str,0,0.0
+Original (student-mat.csv),nursery,str,0,0.0
+Original (student-mat.csv),higher,str,0,0.0
+Original (student-mat.csv),internet,str,0,0.0
+Original (student-mat.csv),romantic,str,0,0.0
+Original (student-mat.csv),famrel,int64,0,0.0
+Original (student-mat.csv),freetime,int64,0,0.0
+Original (student-mat.csv),goout,int64,0,0.0
+Original (student-mat.csv),Dalc,int64,0,0.0
+Original (student-mat.csv),Walc,int64,0,0.0
+Original (student-mat.csv),health,int64,0,0.0
+Original (student-mat.csv),absences,int64,0,0.0
+Original (student-mat.csv),G1,int64,0,0.0
+Original (student-mat.csv),G2,int64,0,0.0
+Original (student-mat.csv),G3,int64,0,0.0
+Exp2 Copy (Controlled Missing),school,str,0,0.0
+Exp2 Copy (Controlled Missing),sex,str,0,0.0
+Exp2 Copy (Controlled Missing),age,float64,32,8.1
+Exp2 Copy (Controlled Missing),address,str,0,0.0
+Exp2 Copy (Controlled Missing),famsize,str,0,0.0
+Exp2 Copy (Controlled Missing),Pstatus,str,0,0.0
+Exp2 Copy (Controlled Missing),Medu,int64,0,0.0
+Exp2 Copy (Controlled Missing),Fedu,int64,0,0.0
+Exp2 Copy (Controlled Missing),Mjob,str,0,0.0
+Exp2 Copy (Controlled Missing),Fjob,str,0,0.0
+Exp2 Copy (Controlled Missing),reason,str,0,0.0
+Exp2 Copy (Controlled Missing),guardian,str,0,0.0
+Exp2 Copy (Controlled Missing),traveltime,int64,0,0.0
+Exp2 Copy (Controlled Missing),studytime,float64,32,8.1
+Exp2 Copy (Controlled Missing),failures,int64,0,0.0
+Exp2 Copy (Controlled Missing),schoolsup,str,0,0.0
+Exp2 Copy (Controlled Missing),famsup,str,0,0.0
+Exp2 Copy (Controlled Missing),paid,str,0,0.0
+Exp2 Copy (Controlled Missing),activities,str,0,0.0
+Exp2 Copy (Controlled Missing),nursery,str,0,0.0
+Exp2 Copy (Controlled Missing),higher,str,0,0.0
+Exp2 Copy (Controlled Missing),internet,str,0,0.0
+Exp2 Copy (Controlled Missing),romantic,str,0,0.0
+Exp2 Copy (Controlled Missing),famrel,int64,0,0.0
+Exp2 Copy (Controlled Missing),freetime,int64,0,0.0
+Exp2 Copy (Controlled Missing),goout,int64,0,0.0
+Exp2 Copy (Controlled Missing),Dalc,int64,0,0.0
+Exp2 Copy (Controlled Missing),Walc,int64,0,0.0
+Exp2 Copy (Controlled Missing),health,int64,0,0.0
+Exp2 Copy (Controlled Missing),absences,float64,32,8.1
+Exp2 Copy (Controlled Missing),G1,float64,32,8.1
+Exp2 Copy (Controlled Missing),G2,float64,32,8.1
+Exp2 Copy (Controlled Missing),G3,int64,0,0.0

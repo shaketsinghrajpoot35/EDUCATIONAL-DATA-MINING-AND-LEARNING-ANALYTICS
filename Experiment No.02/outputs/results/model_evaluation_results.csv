@@ -1,0 +1,5 @@
+Model,Feature_Set,Train_MAE,Train_RMSE,Train_R2,Test_MAE,Test_MSE,Test_RMSE,Test_R2
+Gradient Boosting,Primary (4 features),0.7134,1.2401,0.9268,1.0997,3.1863,1.785,0.8446
+Random Forest,Primary (4 features),0.4791,0.9465,0.9573,1.1024,3.2558,1.8044,0.8412
+Gradient Boosting (Full Features),All 32 features,0.4869,0.7144,0.9757,1.1483,3.9254,1.9813,0.8086
+Linear Regression,Primary (4 features),1.1485,1.8706,0.8334,1.3126,4.179,2.0443,0.7962

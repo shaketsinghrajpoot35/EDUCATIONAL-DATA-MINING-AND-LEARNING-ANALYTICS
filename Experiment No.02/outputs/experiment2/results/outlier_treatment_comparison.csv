@@ -1,0 +1,6 @@
+Variable,Stage,Valid_Count,Missing_Count,Mean,Median,Std_Dev,Variance,Min,Max
+absences,1. Original (Natural Outliers),395,0,5.7089,4.0,8.0031,64.0495,0.0,75.0
+absences,2. Z-Score Outliers Removed (|Z|>3),389,0,5.0437,4.0,5.6969,32.4543,0.0,28.0
+absences,3. Winsorized (95th Pct Cap),395,0,5.0953,4.0,5.2461,27.5214,0.0,18.0
+G2,1. Original (Natural Outliers),395,0,10.7139,11.0,3.7615,14.1489,0.0,19.0
+G2,3. Winsorized (5th Pct Floor),395,0,10.9473,10.8182,3.2443,10.5253,5.0,19.0
